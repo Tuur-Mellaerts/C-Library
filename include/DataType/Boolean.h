@@ -8,4 +8,4 @@
 #define true    (1) /**< Defines the Boolean value `true` or `1`. */
 #define false   (0) /**< Defines the Boolean value `false` or `0`. */
 
-#define bool    _Bool   /**< Defines the Boolean type `bool`. */
+typedef _Bool bool; /**< Defines the Boolean type `bool`. */
